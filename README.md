@@ -34,12 +34,9 @@ Fullstack software engineer with solid experience in mobile development, applica
   <a href="https://www.jetbrains.com/pt-br/idea/"><img src="https://skillicons.dev/icons?i=idea"/></a>
   <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions"/></a>
   <a href="https://www.jenkins.io/"><img src="https://skillicons.dev/icons?i=jenkins"/></a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/vitor-gon%C3%A7alves-vieira-0556aa176/"><img src="https://skillicons.dev/icons?i=linkedin"/></a>
   <a href="https://discord.com/users/277607401069477888"><img src="https://skillicons.dev/icons?i=discord"/></a>
 </p>
+
 <!--
 <p align="center">
   <a href="https://steamcommunity.com/id/crizon22"><img src="https://img.shields.io/badge/Steam-000000?&logo=steam&logoColor=white"/></a>
